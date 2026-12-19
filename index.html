@@ -1,392 +1,218 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CO">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO On-Page Profesional -->
-    <title>Valery Eventos | Guía de Organización y Planificación de Eventos en Barranquilla</title>
-    <meta name="description" content="Portal informativo y de orientación en logística, cronogramas y coordinación para la organización de eventos sociales y corporativos en Barranquilla. Dirigido por ANA VIRGILIA ROCA OSPINO.">
-    <meta name="keywords" content="Valery Eventos, organizacion de eventos barranquilla, planificacion de eventos, logistica de eventos, gestion de banquetes, ana virgilia roca ospino">
-    <meta name="author" content="ANA VIRGILIA ROCA OSPINO">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://tu-dominio.com/index.html">
-    
-    <!-- Open Graph / Meta Social -->
-    <meta property="og:title" content="Valery Eventos - Orientación y Planificación de Eventos">
-    <meta property="og:description" content="Aprende sobre gestión de tiempos, presupuestos y logística técnica para eventos memorables en Barranquilla.">
-    <meta property="og:type" content="website">
-
-    <!-- SEO Técnico: Preconnect Fuentes -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-        /* Variables de Estilo Elegant Event */
-        :root {
-            --primary: #2d1b36;
-            --accent: #b8860b;
-            --accent-light: #fef9e7;
-            --bg-light: #faf8f5;
-            --card-bg: #ffffff;
-            --text-dark: #1f1824;
-            --text-muted: #615568;
-            --border: #ebdccb;
-            --radius: 12px;
-            --transition: all 0.3s ease;
-        }
-
-        /* CSS Reset & Accesibilidad */
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            background-color: var(--bg-light);
-            color: var(--text-dark);
-            line-height: 1.6;
-        }
-        h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; color: var(--primary); }
-        a { text-decoration: none; color: inherit; }
-
-        /* Encabezado y Navegación */
-        .navbar {
-            background: rgba(255, 255, 255, 0.96);
-            backdrop-filter: blur(10px);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            border-bottom: 1px solid var(--border);
-            padding: 1.1rem 6%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .brand-logo {
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: var(--primary);
-            letter-spacing: -0.5px;
-        }
-        .brand-logo span { color: var(--accent); }
-        .btn-cta {
-            background-color: var(--accent);
-            color: #ffffff;
-            padding: 0.8rem 1.6rem;
-            border-radius: 30px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            border: none;
-            cursor: pointer;
-            transition: var(--transition);
-            display: inline-block;
-            box-shadow: 0 4px 12px rgba(184, 134, 11, 0.2);
-        }
-        .btn-cta:hover { background-color: #966d08; transform: translateY(-2px); }
-
-        /* Hero Section */
-        .hero {
-            padding: 5rem 6%;
-            background: radial-gradient(circle at 90% 10%, #f7ebd9, transparent 50%), var(--bg-light);
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 3.5rem;
-            align-items: center;
-            min-height: 78vh;
-        }
-        .hero-title { font-size: clamp(2.4rem, 4.5vw, 3.8rem); line-height: 1.15; margin-bottom: 1.2rem; }
-        .hero-subtitle { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 2.2rem; font-weight: 400; }
-        .hero-img-wrapper {
-            background: #ffffff;
-            padding: 1.2rem;
-            border-radius: var(--radius);
-            box-shadow: 0 20px 30px -10px rgba(45, 27, 54, 0.08);
-            border: 1px solid var(--border);
-        }
-        .hero-img-wrapper img { width: 100%; border-radius: 8px; height: auto; display: block; }
-
-        /* Secciones */
-        .section { padding: 5rem 6%; }
-        .section-title { text-align: center; font-size: 2.3rem; margin-bottom: 0.8rem; }
-        .section-sub { text-align: center; color: var(--text-muted); max-width: 680px; margin: 0 auto 3.5rem; font-size: 1.05rem; }
-
-        /* Beneficios Grid */
-        .cards-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-            gap: 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .card {
-            background: var(--card-bg);
-            padding: 2.2rem;
-            border-radius: var(--radius);
-            border: 1px solid var(--border);
-            transition: var(--transition);
-        }
-        .card:hover { border-color: var(--accent); transform: translateY(-4px); box-shadow: 0 12px 20px -5px rgba(0,0,0,0.05); }
-        .card-number {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2.2rem;
-            color: var(--accent);
-            font-weight: 700;
-            margin-bottom: 0.8rem;
-        }
-
-        /* Propuesta de Valor */
-        .value-box {
-            background: #ffffff;
-            border-radius: var(--radius);
-            padding: 3.5rem;
-            border: 1px solid var(--border);
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-        .value-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.8rem; }
-        .value-item { display: flex; gap: 14px; align-items: flex-start; }
-        .badge-check { color: var(--accent); font-weight: bold; font-size: 1.2rem; }
-
-        /* Transparencia / Prueba Social Honesta */
-        .transparency-banner {
-            background: var(--primary);
-            color: #ffffff;
-            padding: 3.5rem 2.5rem;
-            border-radius: var(--radius);
-            max-width: 950px;
-            margin: 0 auto;
-            text-align: center;
-        }
-        .transparency-banner h3 { color: #f3e5ab; font-size: 1.8rem; margin-bottom: 1.2rem; }
-        .transparency-banner p { opacity: 0.9; font-size: 1.05rem; line-height: 1.7; }
-
-        /* Formulario y Contacto */
-        .contact-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 3rem;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-        .info-panel {
-            background: var(--accent-light);
-            padding: 2.8rem;
-            border-radius: var(--radius);
-            border: 1px solid var(--border);
-        }
-        .info-panel h3 { margin-bottom: 1.5rem; font-size: 1.8rem; }
-        .info-row { margin-bottom: 1.1rem; font-size: 0.98rem; }
-        .info-row strong { color: var(--primary); }
-
-        .form-panel {
-            background: #ffffff;
-            padding: 2.8rem;
-            border-radius: var(--radius);
-            border: 1px solid var(--border);
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
-        }
-        .form-group { margin-bottom: 1.3rem; }
-        .form-group label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 0.4rem; color: var(--primary); }
-        .form-input {
-            width: 100%;
-            padding: 0.8rem 1rem;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            font-family: inherit;
-            font-size: 0.95rem;
-        }
-        .form-input:focus { outline: 2px solid var(--accent); border-color: transparent; }
-        .alert-box {
-            display: none;
-            background: #e6f4ea;
-            color: #137333;
-            padding: 1rem;
-            border-radius: 8px;
-            font-size: 0.92rem;
-            margin-top: 1.2rem;
-            text-align: center;
-        }
-
-        /* Footer Legal */
-        footer {
-            background: var(--primary);
-            color: #cbbccf;
-            padding: 3.5rem 6% 1.8rem;
-            font-size: 0.88rem;
-            border-top: 1px solid #3d2749;
-        }
-        .footer-links { text-align: center; margin-bottom: 1.8rem; }
-        .footer-links a { color: #ffffff; margin: 0 15px; text-decoration: underline; font-weight: 500; }
-        .footer-legal-notice { max-width: 850px; margin: 0 auto; text-align: center; opacity: 0.7; line-height: 1.6; font-size: 0.82rem; }
-
-        /* Responsive Design */
-        @media (max-width: 900px) {
-            .hero, .contact-container { grid-template-columns: 1fr; }
-            .section { padding: 3.5rem 5%; }
-            .value-box { padding: 2rem; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiquetes y ofertas especiales de bus en Barranquilla</title>
+<meta name="description" content="Consulta cómo obtener información de tiquetes para bus y acceder a ofertas especiales con descuentos de hasta el 50% en Barranquilla.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://tiquetesbus.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="tiquetesbus">
+<meta property="og:title" content="Tiquetes y ofertas especiales de bus en Barranquilla">
+<meta property="og:description" content="Consulta cómo obtener información de tiquetes para bus y acceder a ofertas especiales con descuentos de hasta el 50% en Barranquilla.">
+<meta property="og:url" content="https://tiquetesbus.onrender.com/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#e0a11b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('con-js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tiquetesbus.onrender.com/#negocio","name":"tiquetesbus","url":"https://tiquetesbus.onrender.com/","description":"Consulta cómo obtener información de tiquetes para bus y acceder a ofertas especiales con descuentos de hasta el 50% en Barranquilla.","telephone":"+573016754344","email":"onyde.elian@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Cra. 52b #942","addressLocality":"Barranquilla","addressCountry":"CO"},"founder":{"@type":"Person","name":"ANA VIRGILIA ROCA OSPINO"}},{"@type":"WebSite","@id":"https://tiquetesbus.onrender.com/#sitio","url":"https://tiquetesbus.onrender.com/","name":"tiquetesbus","inLanguage":"es","publisher":{"@id":"https://tiquetesbus.onrender.com/#negocio"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cobran por brindar la información de tiquetes y ofertas?","acceptedAnswer":{"@type":"Answer","text":"No, la información se entrega sin costo ni comisiones."}},{"@type":"Question","name":"¿Puedo comprar el tiquete directamente aquí?","acceptedAnswer":{"@type":"Answer","text":"No vendo ni tramito la compra de tiquetes, solo informo sobre las ofertas existentes."}},{"@type":"Question","name":"¿En qué meses suelen aparecer las ofertas de hasta el 50%?","acceptedAnswer":{"@type":"Answer","text":"Te indico los meses con más promociones según la ruta y el destino que consultes."}},{"@type":"Question","name":"¿Las ofertas aplican para cualquier ruta de bus?","acceptedAnswer":{"@type":"Answer","text":"Depende de la disponibilidad y las promociones activas en cada ruta. Consúltame para más detalles."}},{"@type":"Question","name":"¿Qué necesito para recibir la información?","acceptedAnswer":{"@type":"Answer","text":"Solo debes escribir por WhatsApp y decirme la ruta o ciudad de tu interés."}},{"@type":"Question","name":"¿Cuánto tiempo tarda la respuesta después de escribir?","acceptedAnswer":{"@type":"Answer","text":"Te respondo en horario de atención: lunes a domingo de 8:00 a.m. a 5:00 p.m."}},{"@type":"Question","name":"¿Siempre hay descuentos disponibles?","acceptedAnswer":{"@type":"Answer","text":"Las ofertas dependen de temporadas y rutas, por lo que pueden variar."}},{"@type":"Question","name":"¿El servicio es solo para personas en Barranquilla?","acceptedAnswer":{"@type":"Answer","text":"La atención se realiza desde Barranquilla, pero puedes escribir desde cualquier lugar."}}]}]}</script>
+<style>
+@font-face{font-family:"Newsreader";src:url("fuentes/newsreader.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("fuentes/public-sans.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+:root{--marca:#e0a11b;--sobre:#14161a;--marca-h:#e4ae3b;--enlace:#946a11;--claro:#e0a11b;--tenue:#fdf9f0;--oscuro:#3e3116;--tinta:#27241c;--suave:#64625b;--linea:#dcd9cf;--r:0px;--ft:"Newsreader",Georgia,"Times New Roman",serif;--fx:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--esp:clamp(3.75rem,8vw,7rem)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--fx);font-size:1.0625rem;line-height:1.65;color:var(--tinta);background:#fff;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--ft);font-weight:500;line-height:1.12;letter-spacing:-0.015em;text-wrap:balance;overflow-wrap:break-word}
+h1{font-size:clamp(2.3rem,5.83vw,4.43rem)}
+h2{font-size:clamp(1.75rem,3.67vw,2.92rem)}
+h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.005em}
+p{text-wrap:pretty}
+a{color:var(--enlace);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--enlace);outline-offset:3px}
+.oscuro :focus-visible,.hero-foto :focus-visible,footer :focus-visible{outline-color:#fff}
+.ancho{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+.saltar{position:absolute;left:-999px}.saltar:focus{left:1rem;top:1rem;background:#fff;padding:.75rem 1rem;z-index:50}
+.ic{width:1.5rem;height:1.5rem;flex:none}
+.sec{padding-block:var(--esp)}.tenue{background:var(--tenue)}
+.oscuro{background:var(--oscuro);color:#fff}.oscuro p{color:rgba(255,255,255,.78)}
+.suave{color:var(--suave)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.25rem;padding:.8rem 1.6rem;background:var(--marca);color:var(--sobre);border:1.5px solid var(--marca);border-radius:var(--r);font:600 1rem/1.25 var(--fx);text-decoration:none;cursor:pointer;transition:background-color .18s,border-color .18s,color .18s}
+.btn:hover{background:var(--marca-h);border-color:var(--marca-h)}
+.btn .ic{width:1.2rem;height:1.2rem}
+.btn-linea{background:transparent;color:inherit;border-color:currentColor}.btn-linea:hover{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.hero-foto .btn-linea:hover{background:#fff;border-color:#fff;color:var(--tinta)}
+.acciones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.aviso-indep{background:var(--tinta);color:#fff;font-size:.9rem;line-height:1.45;padding:.65rem 0;text-align:center}
+.cab{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--linea)}
+.cab .ancho{display:flex;align-items:center;gap:1.5rem;min-height:4.5rem}
+.logo{display:inline-flex;align-items:center;gap:.65rem;font-family:var(--ft);font-weight:600;font-size:1.2rem;line-height:1.15;color:var(--tinta);text-decoration:none;margin-right:auto}
+.logo svg{width:2rem;height:2rem;flex:none}
+.nav{display:flex;align-items:center;gap:1.6rem}
+.nav a:not(.btn){color:var(--tinta);text-decoration:none;font-size:.97rem;font-weight:500;white-space:nowrap}.nav a:not(.btn):hover{color:var(--enlace);text-decoration:underline}
+.nav .btn{min-height:2.75rem;padding:.5rem 1.15rem;font-size:.95rem;white-space:nowrap}
+.abrir{display:none;background:none;border:1px solid var(--linea);border-radius:var(--r);width:2.9rem;height:2.9rem;padding:0;align-items:center;justify-content:center;color:var(--tinta);cursor:pointer}
+@media(max-width:900px){.abrir{display:inline-flex}.con-js .nav{display:none}.con-js .nav.abierto{display:flex}.nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--linea);padding:.5rem 1.25rem 1.25rem}.nav a:not(.btn){padding:.85rem 0;border-bottom:1px solid var(--linea);font-size:1.05rem}.nav .btn{margin-top:1rem;min-height:3.1rem}html:not(.con-js) .nav{position:static}html:not(.con-js) .cab .ancho{flex-wrap:wrap}html:not(.con-js) .abrir{display:none}}
+.lead{font-size:clamp(1.1rem,1.5vw,1.25rem);line-height:1.6;max-width:36em}
+.datos-hero{display:flex;flex-wrap:wrap;gap:1rem 2.25rem;margin-top:2.25rem;padding-top:1.4rem;border-top:1px solid var(--linea);font-size:.97rem}
+.datos-hero li{display:flex;gap:.6rem;align-items:flex-start;max-width:19rem;line-height:1.45}.datos-hero .ic{width:1.25rem;height:1.25rem;color:var(--enlace);margin-top:.1rem}
+.hero-dividido{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);min-height:min(44rem,86vh)}
+.hero-dividido .txt{padding:clamp(3rem,6vw,5.5rem) clamp(1.5rem,5vw,4.5rem) clamp(3rem,6vw,5.5rem) max(1.25rem,calc((100vw - 1160px)/2));align-self:center}
+.hero-dividido .img{position:relative;min-height:20rem}.hero-dividido .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-dividido .lead{margin-top:1.4rem;color:var(--suave)}
+.hero-foto{position:relative;color:#fff;background:var(--oscuro);isolation:isolate;display:flex;align-items:flex-end;min-height:min(46rem,88vh)}
+.hero-foto>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-foto::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,14,16,.86),rgba(12,14,16,.62) 55%,rgba(12,14,16,.3))}
+.hero-foto .txt{padding-block:clamp(7rem,14vw,11rem) clamp(2.5rem,5vw,4rem);max-width:47rem}.hero-foto .lead{margin-top:1.3rem;color:rgba(255,255,255,.9)}
+.hero-foto .datos-hero{border-color:rgba(255,255,255,.3)}.hero-foto .datos-hero .ic{color:#fff}
+.hero-apilado{padding-top:clamp(3rem,6vw,5.5rem)}
+.hero-apilado .rej{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:2rem clamp(2rem,6vw,5rem);align-items:end}.hero-apilado .lead{color:var(--suave)}
+.hero-apilado .foto{margin-top:clamp(2.5rem,5vw,4rem)}.hero-apilado .foto img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:var(--r)}
+.hero-apilado .datos-hero{padding-bottom:1.5rem}
+.hero-bloque{background:var(--marca);color:var(--sobre)}
+.hero-bloque .rej{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;padding-block:clamp(3rem,6vw,5.5rem)}.hero-bloque.sin-foto .rej{grid-template-columns:minmax(0,50rem)}
+.hero-bloque .lead{margin-top:1.3rem}.hero-bloque .btn:not(.btn-linea){background:var(--sobre);color:#ffffff;border-color:var(--sobre)}
+.hero-bloque .btn-linea:hover{background:var(--sobre);border-color:var(--sobre);color:#ffffff}
+.hero-bloque .datos-hero{border-color:currentColor}.hero-bloque .datos-hero .ic{color:inherit}.hero-bloque img{width:100%;aspect-ratio:4/5;max-height:34rem;object-fit:cover;border-radius:var(--r)}
+.hero-bloque :focus-visible{outline-color:var(--sobre)}
+.encabezado{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1rem clamp(2rem,6vw,5rem);margin-bottom:clamp(2rem,4vw,3.5rem);align-items:end}.encabezado p{color:var(--suave)}
+.oscuro .encabezado p{color:rgba(255,255,255,.78)}
+.of-lista li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:.4rem clamp(2rem,6vw,5rem);padding-block:1.5rem;border-top:1px solid var(--linea)}.of-lista li:last-child{border-bottom:1px solid var(--linea)}
+.of-lista h3{display:flex;gap:.8rem;align-items:center}.of-lista .ic,.of-rejilla .ic{color:var(--enlace)}
+.of-rejilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.25rem clamp(2rem,6vw,5rem)}.of-rejilla li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.3rem 1.1rem}.of-rejilla .ic{width:1.8rem;height:1.8rem;grid-row:span 2}
+.of-lista p,.of-rejilla p{color:var(--suave)}
+.alcance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(2.5rem,5vw,4rem);border:1px solid var(--linea);border-radius:var(--r);overflow:hidden;background:#fff}.alcance.uno{grid-template-columns:1fr}
+.alcance>div{padding:clamp(1.5rem,3vw,2.25rem)}.alcance>div+div{border-left:1px solid var(--linea)}.alcance ul{margin-top:1rem;display:grid;gap:.7rem}.alcance li{display:flex;gap:.7rem;line-height:1.5}.alcance li .ic{width:1.2rem;height:1.2rem;margin-top:.17rem;color:var(--enlace)}.alcance .no .ic{color:var(--suave)}
+.be-foto{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center}.be-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}.be-foto.sin-foto{grid-template-columns:minmax(0,46rem)}
+.be-foto ul{margin-top:2rem;display:grid;gap:1.6rem}.be-foto li p,.be-col p{color:var(--suave);margin-top:.3rem}
+.be-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15.5rem),1fr));gap:2.25rem 2.5rem}.be-col li{border-top:2px solid var(--marca);padding-top:1.1rem}
+.be-osc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:2rem clamp(2rem,6vw,5rem)}.be-osc li{padding-block:1.35rem;border-top:1px solid rgba(255,255,255,.22)}.be-osc li p{margin-top:.3rem}
+.pr-linea{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:2.25rem 1.75rem;counter-reset:p}.pr-linea li{counter-increment:p;border-top:1px solid var(--linea);padding-top:1.25rem}
+.pr-linea li::before,.pr-vert li::before{content:counter(p);font:500 1.9rem/1 var(--ft);color:var(--enlace);display:block;margin-bottom:.8rem}.pr-linea p,.pr-vert p{color:var(--suave);margin-top:.35rem}
+.dos{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:2rem clamp(2rem,6vw,5rem);align-items:start}
+.pr-vert{counter-reset:p}.pr-vert li{counter-increment:p;display:grid;grid-template-columns:3.2rem minmax(0,1fr);padding-block:1.4rem;border-top:1px solid var(--linea)}.pr-vert li::before{margin:0}
+.prosa p+p{margin-top:1.1rem}.prosa p{max-width:40em}
+.precio{display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:1.5rem 3rem;align-items:center;border:1.5px solid var(--marca);border-radius:var(--r);padding:clamp(1.6rem,4vw,3rem);background:#fff}.precio strong{display:block;font:500 clamp(1.25rem,2.2vw,1.65rem)/1.35 var(--ft);margin-block:.8rem .6rem}
+.testi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:2.5rem}.testi blockquote{border-left:2px solid var(--marca);padding-left:1.4rem;font-size:1.12rem}.testi cite{display:block;margin-top:.8rem;font-style:normal;font-size:.97rem;color:var(--suave)}
+.nos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(2rem,6vw,5rem);align-items:center}.nos.izquierda>.foto{order:-1}.nos.sin-foto{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.nos .foto img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r)}.nos .prosa{margin-top:1.3rem}
+.ficha{margin-top:1.8rem;border-top:1px solid var(--linea);font-size:1rem}.ficha div{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;padding-block:.7rem;border-bottom:1px solid var(--linea)}.ficha dt{color:var(--suave)}.ficha dd{overflow-wrap:anywhere}
+.faq details{border-top:1px solid var(--linea)}.faq details:last-child{border-bottom:1px solid var(--linea)}.faq summary{display:flex;justify-content:space-between;gap:1.5rem;padding-block:1.2rem;font-weight:600;font-size:1.08rem;line-height:1.4;cursor:pointer;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary .ic{color:var(--enlace);transition:transform .2s}.faq details[open] summary .ic{transform:rotate(45deg)}.faq details p{padding:0 2.5rem 1.5rem 0;color:var(--suave)}
+.contacto{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2.5rem,6vw,5rem);align-items:start}.contacto .lead{margin-top:1rem;font-size:1.0625rem;color:var(--suave)}
+.vias{margin-top:2rem;display:grid;gap:1.15rem}.vias li{display:flex;gap:.9rem;line-height:1.5;overflow-wrap:anywhere}.vias .ic{color:var(--enlace);margin-top:.05rem}.vias span span{display:block;font-size:.93rem;color:var(--suave)}
+form{background:#fff;border:1px solid var(--linea);border-radius:var(--r);padding:clamp(1.4rem,3.5vw,2.4rem);display:grid;gap:1.15rem}
+.campo label{display:block;font-weight:600;font-size:.98rem;margin-bottom:.4rem}.campo input,.campo textarea{width:100%;font:inherit;font-size:1rem;color:var(--tinta);background:#fff;border:1px solid #868c94;border-radius:min(var(--r),8px);padding:.8rem .9rem}.campo textarea{min-height:7rem;resize:vertical}
+.acepto{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.7rem;font-size:.95rem;line-height:1.5}.acepto input{width:1.25rem;height:1.25rem;margin:.12rem 0 0;accent-color:var(--enlace)}
+.nota{font-size:.92rem;line-height:1.5;color:var(--suave)}.trampa{position:absolute;left:-9999px}
+footer{background:var(--oscuro);color:rgba(255,255,255,.8);font-size:.97rem;padding-block:clamp(3rem,6vw,4.5rem) 2rem}footer a{color:#fff}footer .rej{display:grid;grid-template-columns:1.5fr 1.2fr 1fr;gap:2.5rem}footer .t{color:#fff;font-family:var(--ft);font-weight:600;font-size:1.1rem;margin-bottom:.9rem}footer li+li{margin-top:.55rem}footer .pie{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.2);font-size:.92rem}footer li,footer p{overflow-wrap:anywhere}
+.legal{padding-block:clamp(2.5rem,6vw,5rem)}.legal .rej{display:grid;grid-template-columns:15rem minmax(0,44rem);gap:3rem clamp(2rem,6vw,5rem)}.legal .cuerpo{overflow-wrap:anywhere}.legal h1{font-size:clamp(2rem,4vw,2.9rem)}.legal .cuerpo h2{font-size:1.35rem;margin:2.5rem 0 .8rem;scroll-margin-top:6rem}.legal .cuerpo p,.legal .cuerpo ul{margin-top:.85rem}.legal .cuerpo li{list-style:disc;margin:.4rem 0 0 1.25rem}
+.legal .datos-caja{background:var(--tenue);border-left:4px solid var(--marca);border-radius:var(--r);padding:1rem 1.25rem;margin-top:1rem}
+.legal .datos-caja ul{margin-top:0}.legal .datos-caja li{list-style:none;margin:.35rem 0 0 0}.legal .datos-caja li:first-child{margin-top:0}
+.indice{position:sticky;top:6.5rem;align-self:start;font-size:.95rem}.indice li{border-top:1px solid var(--linea)}.indice a{display:block;padding:.55rem 0;color:var(--suave);text-decoration:none;line-height:1.4}.indice a:hover{color:var(--enlace);text-decoration:underline}
+.cookies{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--linea);box-shadow:0 -6px 24px rgba(0,0,0,.1);padding:1rem 0}.cookies .ancho{display:flex;gap:1rem 2rem;align-items:center;justify-content:space-between;flex-wrap:wrap}.cookies p{font-size:.95rem;flex:1 1 22rem}.cookies .btn{min-height:2.75rem;padding:.5rem 1.3rem}.cookies[hidden]{display:none}.cookies .b{display:flex;gap:.7rem}
+.fijo{display:none}
+@media(max-width:900px){.hero-dividido,.hero-apilado .rej,.hero-bloque .rej,.encabezado,.be-foto,.be-osc,.dos,.nos,.nos.sin-foto,.contacto,.legal .rej{grid-template-columns:minmax(0,1fr)}.hero-dividido{min-height:0}.hero-dividido .txt{padding-inline:1.25rem;padding-block:2.75rem}.hero-dividido .img{min-height:0;aspect-ratio:4/3}.be-foto img,.hero-bloque img{aspect-ratio:4/3}.hero-apilado .foto img{aspect-ratio:16/10}.nos.izquierda>.foto{order:0}.indice{position:static}footer .rej{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.of-lista li,.of-rejilla,.alcance,.precio,footer .rej{grid-template-columns:minmax(0,1fr)}.alcance>div+div{border-left:0;border-top:1px solid var(--linea)}.acciones .btn{width:100%}.ficha div{grid-template-columns:minmax(0,1fr);gap:.1rem}.logo{font-size:1.08rem}.datos-hero{flex-direction:column;gap:.8rem}.fijo{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--linea);padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom))}.fijo .btn{min-height:3rem;padding:.5rem}.con-fijo{padding-bottom:4.4rem}.con-fijo footer{padding-bottom:2.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
-<body>
+<body class="con-fijo">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<div class="aviso-indep"><div class="ancho">Sitio independiente de ANA VIRGILIA ROCA OSPINO. No es una página de brasilia, torcoroma etc ni actúa en su nombre.</div></div>
+<header class="cab"><div class="ancho">
+<a class="logo" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="6" fill="#e0a11b"/><text x="16" y="22.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#14161a">T</text></svg><span>tiquetesbus</span></a>
+<button class="abrir" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="nav" id="menu" aria-label="Principal">
+<a href="#oferta">Contenido</a>
+<a href="#como-funciona">Cómo funciona</a>
+<a href="#nosotros">Quiénes somos</a>
+<a href="#preguntas">Preguntas</a>
+<a class="btn" href="#contacto">Solicitar información</a>
+</nav>
+</div></header>
+<main id="contenido">
+<section class="hero-apilado" id="inicio"><div class="ancho"><div class="rej"><h1>Información de tiquetes y ofertas especiales de bus</h1><div><p class="lead">Te informo cómo acceder a descuentos de hasta el 50% en tiquetes de bus, detallando en qué meses hay promociones y cómo aprovecharlas.</p><div class="acciones"><a class="btn" href="#contacto">Escríbeme por WhatsApp</a><a class="btn btn-linea" href="tel:+573016754344"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>3016754344</a></div></div></div><ul class="datos-hero"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Barranquilla, atención virtual</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Lunes a domingo de 8:00 a.m. a 5:00 p.m.</span></li></ul></div></section>
+<section class="sec" id="oferta"><div class="ancho">
+<div class="encabezado"><h2>Te oriento para encontrar ofertas en tiquetes de bus</h2><p>Recibe información sobre meses y rutas con descuentos en tiquetes. Es solo orientación, sin ventas ni cobros.</p></div>
+<ul class="of-rejilla"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><h3>Información de descuentos según temporada</h3><p>Conoce en qué meses suelen publicarse las ofertas más altas en tiquetes.</p></li>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.7 8.7a2.43 2.43 0 0 0 3.42 0l6.58-6.58a2.43 2.43 0 0 0 0-3.42zM7.5 7.5h.01"/></svg><h3>Ofertas especiales hasta del 50%</h3><p>Te indico cuándo y dónde suelen estar disponibles promociones para viajar más económico.</p></li>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><h3>Orientación sobre rutas y disponibilidad</h3><p>Te ayudo a saber qué rutas tienen más promociones activas según lo consultado.</p></li>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><h3>Atención directa por WhatsApp</h3><p>Recibe la información que buscas de forma personalizada y directa.</p></li></ul>
+<div class="alcance uno"><div class="si"><h3>Qué incluye</h3><ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Calendario de meses con descuentos</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Guía para identificar ofertas especiales</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Información orientativa sobre rutas</span></li></ul></div></div>
+</div></section>
+<section class="sec" id="como-funciona"><div class="ancho dos"><h2>Cómo recibir la información</h2><ol class="pr-vert"><li><div><h3>Escribe por WhatsApp</h3><p>Envía tu consulta sobre tiquetes y meses de ofertas usando el formulario.</p></div></li>
+<li><div><h3>Indica tu ruta o destino</h3><p>Dime la ruta o ciudad de tu interés para buscar los datos relevantes de promociones.</p></div></li>
+<li><div><h3>Recibe la orientación</h3><p>Te envío la información sobre meses y condiciones de descuentos vigentes.</p></div></li>
+<li><div><h3>Decide con los datos</h3><p>Usa la información recibida para elegir cuándo comprar tu tiquete.</p></div></li></ol></div></section>
+<section class="sec oscuro"><div class="ancho be-osc"><h2>Por qué consultar antes de comprar tu tiquete</h2><ul><li><h3>Ahorro en tu viaje</h3><p>Puedes acceder a descuentos de hasta el 50% en ciertas temporadas.</p></li>
+<li><h3>Información útil y puntual</h3><p>Obtienes datos concretos para decidir cuándo y cómo comprar tu tiquete.</p></li>
+<li><h3>Aprovecha promociones vigentes</h3><p>Al saber los meses con descuentos, puedes planear tu compra para no perder ofertas.</p></li>
+<li><h3>Sin cobros ni intermediación</h3><p>Solo orientación informativa. No se tramitan ventas ni pagos.</p></li></ul></div></section>
+<section class="sec"><div class="ancho dos"><h2>Cómo encontrar ofertas especiales en tiquetes de bus</h2><div class="prosa"><p>Las promociones en tiquetes para bus suelen activarse en meses específicos. Aquí te informo cuáles son esos periodos y te ayudo a identificar ofertas de hasta el 50% sobre el valor regular. Así puedes planificar tu viaje y ahorrar en el momento adecuado.</p>
+<p>No realizo venta directa de tiquetes ni cobros. El objetivo es orientarte sobre cómo y cuándo puedes acceder a descuentos especiales, según la información disponible para cada temporada y ruta.</p>
+<p>La atención es personalizada y se realiza por WhatsApp. Puedes consultar dudas sobre ciudades, rutas o condiciones para obtener las ofertas, y recibirás datos útiles para decidir antes de comprar tu tiquete.</p></div></div></section>
+<section class="sec" id="nosotros"><div class="ancho nos sin-foto"><div><h2>Atiende Ana Virgilia Roca Ospino</h2><div class="prosa"><p>Soy Ana Virgilia Roca Ospino y te ayudo a encontrar información confiable sobre tiquetes de bus y promociones especiales. Atiendo personalmente desde Barranquilla, Cra. 52b #942, de lunes a domingo de 8:00 a.m. a 5:00 p.m.</p>
+<p>Trabajo de manera informativa, sin intermediación en ventas ni cobros. Puedes comunicarte por WhatsApp para solicitar orientación sobre rutas y meses con descuentos.</p></div></div><div><dl class="ficha"><div><dt>Responsable</dt><dd>ANA VIRGILIA ROCA OSPINO</dd></div><div><dt>Dirección</dt><dd>Cra. 52b #942, Barranquilla, Colombia</dd></div></dl></div></div></section>
+<section class="sec tenue" id="preguntas"><div class="ancho dos"><h2>Preguntas frecuentes</h2><div class="faq"><details><summary>¿Cobran por brindar la información de tiquetes y ofertas?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>No, la información se entrega sin costo ni comisiones.</p></details>
+<details><summary>¿Puedo comprar el tiquete directamente aquí?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>No vendo ni tramito la compra de tiquetes, solo informo sobre las ofertas existentes.</p></details>
+<details><summary>¿En qué meses suelen aparecer las ofertas de hasta el 50%?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Te indico los meses con más promociones según la ruta y el destino que consultes.</p></details>
+<details><summary>¿Las ofertas aplican para cualquier ruta de bus?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Depende de la disponibilidad y las promociones activas en cada ruta. Consúltame para más detalles.</p></details>
+<details><summary>¿Qué necesito para recibir la información?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Solo debes escribir por WhatsApp y decirme la ruta o ciudad de tu interés.</p></details>
+<details><summary>¿Cuánto tiempo tarda la respuesta después de escribir?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Te respondo en horario de atención: lunes a domingo de 8:00 a.m. a 5:00 p.m.</p></details>
+<details><summary>¿Siempre hay descuentos disponibles?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Las ofertas dependen de temporadas y rutas, por lo que pueden variar.</p></details>
+<details><summary>¿El servicio es solo para personas en Barranquilla?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>La atención se realiza desde Barranquilla, pero puedes escribir desde cualquier lugar.</p></details></div></div></section>
+<section class="sec" id="contacto"><div class="ancho contacto">
+<div><h2>Solicita información sobre ofertas de tiquetes</h2><p class="lead">Después de escribir por WhatsApp, recibirás orientación personalizada sobre meses, rutas y condiciones de ofertas especiales.</p>
+<ul class="vias"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span><span>Teléfono</span><a href="tel:+573016754344">3016754344</a></span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><span>Correo</span><a href="mailto:onyde.elian@gmail.com">onyde.elian@gmail.com</a></span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><span>Dirección</span>Cra. 52b #942, Barranquilla, Colombia</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><span>Horario</span>Lunes a domingo de 8:00 a.m. a 5:00 p.m.</span></li></ul></div>
+<form id="formulario">
+<div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" maxlength="100" required></div>
+<div class="campo"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" autocomplete="tel" maxlength="30" required></div>
+<div class="campo"><label for="correo">Correo (opcional)</label><input id="correo" name="correo" type="email" autocomplete="email" maxlength="120"></div>
+<div class="campo"><label for="mensaje">¿Qué necesitas?</label><textarea id="mensaje" name="mensaje" maxlength="2000" required></textarea></div>
 
-    <!-- Navegación -->
-    <header class="navbar">
-        <div class="brand-logo">Valery Eventos <span>.</span></div>
-        <a href="#contacto" class="btn-cta">Solicita orientación para la planificación de tu evento</a>
-    </header>
+<label class="acepto"><input type="checkbox" name="acepto" value="si" required><span>Autorizo el tratamiento de mis datos para responder esta solicitud, según la <a href="politica-de-privacidad.html">política de privacidad</a>.</span></label>
+<button class="btn" type="submit"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>Enviar por WhatsApp</button>
+<p class="nota">Se abrirá WhatsApp con tu mensaje listo para enviar. Usamos tus datos solo para contactarte por esta solicitud. No pedimos contraseñas ni datos bancarios.</p>
+</form></div></section>
+</main>
+<footer><div class="ancho">
+<div class="rej">
+<div><p class="t">tiquetesbus</p><p>Responsable: ANA VIRGILIA ROCA OSPINO (persona natural)</p><p style="margin-top:.9rem">Sitio independiente de ANA VIRGILIA ROCA OSPINO. No es una página de brasilia, torcoroma etc ni actúa en su nombre. Las marcas mencionadas pertenecen a sus titulares.</p></div>
+<div><p class="t">Contacto</p><ul>
+<li><a href="tel:+573016754344">3016754344</a></li>
+<li><a href="mailto:onyde.elian@gmail.com">onyde.elian@gmail.com</a></li>
+<li>Cra. 52b #942, Barranquilla, Colombia</li>
+<li>Lunes a domingo de 8:00 a.m. a 5:00 p.m.</li></ul></div>
+<div><p class="t">Información legal</p><ul>
+<li><a href="politica-de-privacidad.html">Política de privacidad</a></li>
+<li><a href="terminos-y-condiciones.html">Términos y condiciones</a></li>
+<li><a href="politica-de-cookies.html">Política de cookies</a></li>
+</ul></div>
+</div>
+<p class="pie">© 2026 ANA VIRGILIA ROCA OSPINO. </p>
+</div></footer>
 
-    <!-- Hero -->
-    <section class="hero">
-        <div>
-            <h1 class="hero-title">Guía Logística y Asesoría Técnica para la Planificación de Eventos</h1>
-            <p class="hero-subtitle">Descubre las mejores prácticas en gestión de tiempos, selección de espacios, coordinación de banquetería y diagramación de presupuestos para celebraciones impecables en Barranquilla.</p>
-            <a href="#contacto" class="btn-cta">Solicita orientación para la planificación de tu evento</a>
-        </div>
-        <div class="hero-img-wrapper">
-            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=800" alt="Organización y planificación de banquetes y eventos">
-        </div>
-    </section>
-
-    <!-- Beneficios Informativos -->
-    <section class="section">
-        <h2 class="section-title">Pilares de una Organización Exitosa</h2>
-        <p class="section-sub">Un evento memorable se construye mediante la prevención técnica, la estructuración financiera sólida y el control detallado de cada fase.</p>
-        
-        <div class="cards-grid">
-            <div class="card">
-                <div class="card-number">01</div>
-                <h3>Estructuración de Presupuestos</h3>
-                <p>Aprende a distribuir el capital eficientemente entre locación, producción técnica y servicios banqueteros sin generar imprevistos de último minuto.</p>
-            </div>
-            <div class="card">
-                <div class="card-number">02</div>
-                <h3>Cronograma Operativo (Run Sheet)</h3>
-                <p>Establece líneas de tiempo precisas para el montaje de estructuras, pruebas de sonido, flujo de atención a invitados y protocolo de cierre.</p>
-            </div>
-            <div class="card">
-                <div class="card-number">03</div>
-                <h3>Selección de Espacios y Aforo</h3>
-                <p>Evalúa requerimientos técnicos como accesibilidad, potencia eléctrica, ventilación adecuada y normas de seguridad en los salones de Barranquilla.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Propuesta de Valor -->
-    <section class="section" style="background-color: #ffffff;">
-        <div class="value-box">
-            <h2 class="section-title" style="margin-bottom: 2.2rem;">¿Qué Áreas Analizamos en Nuestro Portal?</h2>
-            <ul class="value-list">
-                <li class="value-item">
-                    <span class="badge-check">✦</span>
-                    <div>
-                        <strong>Coordinación de Proveedores:</strong> Criterios objetivos para evaluar contratos de sonorización, iluminación y gastronomía.
-                    </div>
-                </li>
-                <li class="value-item">
-                    <span class="badge-check">✦</span>
-                    <div>
-                        <strong>Diseño de Experiencia de Usuario:</strong> Distribución estratégica de mesas, zonas de flujo y accesibilidad para invitados.
-                    </div>
-                </li>
-                <li class="value-item">
-                    <span class="badge-check">✦</span>
-                    <div>
-                        <strong>Planes de Contingencia:</strong> Gestión de riesgos climáticos, respaldos energéticos y protocolos de asistencia logística.
-                    </div>
-                </li>
-                <li class="value-item">
-                    <span class="badge-check">✦</span>
-                    <div>
-                        <strong>Protocolo y Etiqueta:</strong> Pautas organizativas para recepciones sociales, lanzamientos o aniversarios corporativos.
-                    </div>
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Transparencia y Declaración Informativa -->
-    <section class="section">
-        <div class="transparency-banner">
-            <h3>Compromiso de Transparencia y Honestidad</h3>
-            <p>"En Valery Eventos promovemos la claridad en la gestión cultural y social. Este espacio está destinado a orientar e informar técnica y honestamente sobre la factibilidad, logística y planificación de eventos en Barranquilla, garantizando un servicio personalizado orientado a la excelencia operacional."</p>
-            <p style="margin-top: 1.5rem; font-weight: 600; font-size: 0.95rem; color: #f3e5ab;">— ANA VIRGILIA ROCA OSPINO, Coordinación General</p>
-        </div>
-    </section>
-
-    <!-- Formulario y Datos de Empresa -->
-    <section class="section" id="contacto">
-        <h2 class="section-title">Canal de Consulta Directa</h2>
-        <p class="section-sub">Escríbenos para consultar disponibilidad de asesoría técnica o resolver inquietudes organizativas sobre tu próximo proyecto social o empresarial.</p>
-        
-        <div class="contact-container">
-            <div class="info-panel">
-                <h3>Transparencia Operativa</h3>
-                <div class="info-row"><strong>Titular Responsable:</strong> ANA VIRGILIA ROCA OSPINO</div>
-                <div class="info-row"><strong>Ubicación Física:</strong> Cra. 52b #942, Barranquilla, Colombia</div>
-                <div class="info-row"><strong>Teléfono Directo:</strong> 3016754344</div>
-                <div class="info-row"><strong>Correo Electrónico:</strong> onyde.elian@gmail.com</div>
-                <div class="info-row"><strong>Horario de Atención:</strong> Todos los días de la semana de 8:00am a 5:00pm</div>
-            </div>
-
-            <div class="form-panel">
-                <form id="eventForm">
-                    <div class="form-group">
-                        <label for="nombre">Nombre Completo</label>
-                        <input type="text" id="nombre" class="form-input" required placeholder="Ej. Maria Elena Gómez">
-                    </div>
-                    <div class="form-group">
-                        <label for="telefono">Teléfono de Contacto</label>
-                        <input type="tel" id="telefono" class="form-input" required placeholder="Ej. 3010000000">
-                    </div>
-                    <div class="form-group">
-                        <label for="tipo_evento">Tipo de Evento</label>
-                        <select id="tipo_evento" class="form-input" required>
-                            <option value="">Selecciona una opción...</option>
-                            <option value="social">Evento Social (Boda, Aniversario, Recepción)</option>
-                            <option value="corporativo">Evento Corporativo (Conferencia, Lanzamiento)</option>
-                            <option value="orientacion">Consulta Logística General</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="mensaje">Detalle de la Inquietud</label>
-                        <textarea id="mensaje" class="form-input" rows="3" required placeholder="Escribe el tipo de orientación o cotización informativa que necesitas..."></textarea>
-                    </div>
-                    <button type="submit" class="btn-cta" style="width: 100%; border-radius: 8px;">Solicitar Orientación para la Planificación de tu Evento</button>
-                    
-                    <div class="alert-box" id="alertBox">
-                        Tu consulta ha sido registrada con éxito. La responsable del portal responderá dentro de nuestro horario habitual (8:00am a 5:00pm).
-                    </div>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer Legal -->
-    <footer>
-        <div class="footer-links">
-            <a href="politica-de-privacidad.html">Política de Privacidad</a>
-            <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
-        </div>
-        <p style="text-align: center; margin-bottom: 1rem;">&copy; 2026 Valery Eventos. Administrado por ANA VIRGILIA ROCA OSPINO. Todos los derechos reservados.</p>
-        <p class="footer-legal-notice">Declaración Legal de Destino: Este portal opera bajo carácter estrictamente informativo sobre metodologías y orientación técnica para la organización de eventos. No realiza cobros automatizados, no ofrece esquemas de inversión, ni incluye afirmaciones engañosas o no verificables. Ubicación física atendida en Barranquilla, Colombia.</p>
-    </footer>
-
-    <!-- Scripts Integrados -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const form = document.getElementById('eventForm');
-            const alert = document.getElementById('alertBox');
-
-            form.addEventListener('submit', (e) => {
-                e.preventDefault();
-                alert.style.display = 'block';
-                form.reset();
-
-                setTimeout(() => {
-                    alert.style.display = 'none';
-                }, 5000);
-            });
-        });
-    </script>
+<div class="fijo"><a class="btn btn-linea" href="tel:+573016754344"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Llamar</a><a class="btn" href="#contacto">Solicitar información</a></div>
+<script>
+(function(){
+var b=document.querySelector('.abrir'),m=document.getElementById('menu');
+function cerrar(){m.classList.remove('abierto');b.setAttribute('aria-expanded','false')}
+b.addEventListener('click',function(){b.setAttribute('aria-expanded',String(m.classList.toggle('abierto')))});
+m.addEventListener('click',function(e){if(e.target.closest('a'))cerrar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')cerrar()});
+var f=document.getElementById('formulario');
+f.addEventListener('submit',function(e){e.preventDefault();
+var v=function(n){return f.elements[n].value.trim()};
+var t=['Hola, escribo desde tiquetesbus.onrender.com.','Nombre: '+v('nombre'),'Teléfono: '+v('telefono')].concat(v('correo')?['Correo: '+v('correo')]:[],['Mensaje: '+v('mensaje')]).join('\n');
+window.open('https://wa.me/573016754344?text='+encodeURIComponent(t),'_blank','noopener')});
+})();
+</script>
 </body>
 </html>
